@@ -1,0 +1,168 @@
+/* Variables de Color */
+:root {
+    --color-fondo: #121212; /* Negro muy oscuro, elegante */
+    --color-acento: #FFC300; /* Amarillo-Dorado, juvenil y vibrante */
+    --color-texto-claro: #F0F0F0; /* Texto blanco suave */
+    --color-sombra: #000000;
+}
+
+/* Estilos Generales */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-claro);
+    margin: 0;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 1. CABECERA (Header) */
+header {
+    background-color: var(--color-sombra);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--color-acento);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--color-texto-claro);
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+/* 2. SECCIÓN PRINCIPAL (Hero) */
+.seccion-principal {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 100px 5%;
+    border-bottom: 5px solid var(--color-acento);
+}
+
+.seccion-principal h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: var(--color-acento);
+}
+
+.seccion-principal p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.boton-acento {
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+    text-transform: uppercase;
+}
+
+.boton-acento:hover {
+    background-color: #FFD64D;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* 3. SECCIONES DE CONTENIDO (Main) */
+main {
+    padding: 50px 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.titulo-seccion {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 2.5em;
+    color: var(--color-acento);
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #333;
+}
+
+/* Estilo para Tarjetas de Artículo */
+.articulo-tarjeta {
+    background-color: #202020;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+    border-left: 5px solid var(--color-acento);
+}
+
+.articulo-tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.articulo-tarjeta h3 {
+    color: var(--color-texto-claro);
+    margin-top: 10px;
+}
+
+.fecha-etiqueta {
+    color: var(--color-acento);
+    font-size: 0.9em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.enlace-acento {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* 4. Pie de Página (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--color-sombra);
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Estilo específico para la sección de Talentos */
+.seccion-talento {
+    grid-column: 1 / -1;
+    background-color: #272727;
+    padding: 40px;
+    margin-top: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
